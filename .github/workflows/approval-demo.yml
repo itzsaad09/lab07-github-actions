@@ -1,0 +1,11 @@
+name: Approval Gate Demonstration
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  require-approval:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - run: echo "Approval gate passed; no deployment occurs"
